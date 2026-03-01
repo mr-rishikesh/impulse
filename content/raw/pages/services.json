@@ -1,0 +1,38 @@
+{
+  "id": 15,
+  "slug": "services",
+  "title": "Services",
+  "content": "<h1><b>Your One-Stop Solution for <span style=\"color: #170df2;\">Branding, Interiors &amp; Construction</span></b></h1>\n<p><span style=\"font-weight: 400;\">We specialize in print branding, turnkey civil contracting, integrated MEP systems, and interior fit-outs—delivering seamless, end-to-end project solutions with excellence.</span></p>\n<img src=\"/wp-content/uploads/2025/09/branding-interiors-and-construction.webp\" alt=\"\" />\n<h2>Our Expertise</h2>\n<img src=\"/wp-content/uploads/2025/09/print-branding.webp\" alt=\"print branding\" />\n<a href=\"/services/print-branding\"></a>\n<h2>Print Branding</h2>\n<p>We design impactful print branding—LED signs, glow boards, vinyl, flex, and wide-format printing—helping businesses enhance visibility, brand recall, and customer engagement across retail, airports, and corporate spaces.</p>\n<img src=\"/wp-content/uploads/2025/09/turnkey-civil-contracting.webp\" alt=\"turnkey civil contracting\" />\n<a href=\"/services/turnkey-civil-interior-contractor\"></a>\n<h2>Turnkey Civil Contracting</h2>\n<p>Our turnkey civil contracting ensures quality, efficiency, and on-time delivery—from design coordination and foundation work to complete finishing—trusted by corporations for offices, retail outlets, and large commercial projects.</p>\n<img src=\"/wp-content/uploads/2025/09/mep-design-and-contracting.webp\" alt=\"mep design and contracting\" />\n<a href=\"services/mep-design-contracting\"></a>\n<h2>MEP Design & Contracting</h2>\n<p>We deliver integrated MEP solutions, including design, execution, and coordination of mechanical, electrical, and plumbing systems—ensuring safety, compliance, and efficiency for offices, airports, healthcare, and commercial infrastructure projects.</p>\n<h4>Why Work with Us</h4>\n<h4>2000+ Projects Delivered Across India</h4>\n<h4>Pan-India Presence & Execution Capability</h4>\n<h4>On-Time Delivery Commitment<br></h4>\n<h4>Premium Quality Standards</h4>\n<h4>Experienced & Skilled Team</h4>\n<h2>Projects</h2>\n<a href=\"/projects\"></a>\n<h2>Explore More</h2>\n<img src=\"/wp-content/uploads/2025/09/reliance-trends-led-banner-work.webp\" alt=\"reliance trends led banner work\" />\n<p>Print Branding</p>\n<h2>LED Banner Setup at Reliance Trends Ahmedabad</h2>\n<p><a href=\"/projects/custom-led-banners-reliance-trends\">View Full Portfolio</a></p>\n<img src=\"/wp-content/uploads/2025/09/Civil-MEP-Renovation-Works-AOCC-Project-Office-in-Trivandrum.webp\" alt=\"Civil MEP Renovation Works AOCC Project Office in Trivandrum\" />\n<p>Turnkey Civil Work</p>\n<h2>AOCC Project Office in Trivandrum</h2>\n<p><a href=\"/projects/aocc-trivandrum-civil-mep-renovation\">View Full Portfolio</a></p>\n<img src=\"/wp-content/uploads/2025/09/Lucknow-Airport-Arrival.webp\" alt=\"Lucknow Airport - Arrival\" />\n<p>Interior Fit out & Furniture</p>\n<h2>Lucknow Airport - Arrival (Duty Free)</h2>\n<p><a href=\"/projects/lucknow-airport-duty-free-fitout\">View Full Portfolio</a></p>\n<img src=\"/wp-content/uploads/2025/09/know-more-impulse-branding-solution.webp\" alt=\"know more impulse branding solution\" />\n<h3>Know More How We Transformed Mahindra Solarize Retail Presence Across Rural India</h3>\n<p><a href=\"/contact-us\">Download Now</a></p>\n<h2>Blogs & News</h2>\n<a href=\"/blogs\"></a>\n<h2>Explore More</h2>\n<div class=\"posts-list\" data-element=\"postslist\"><!-- Dynamic posts list — render from posts data --></div>",
+  "type": "page",
+  "status": "publish",
+  "date": "2025-06-21 12:40:35",
+  "modified": "2025-10-28 11:49:27",
+  "author": "1",
+  "excerpt": "",
+  "parent": 0,
+  "menuOrder": 0,
+  "seo": {
+    "title": "",
+    "description": "",
+    "canonical": "",
+    "ogImage": "",
+    "focusKeyword": "",
+    "faqSchema": null,
+    "articleSchema": null
+  },
+  "categories": [],
+  "tags": [],
+  "images": [
+    "wp-content/uploads/2025/09/branding-interiors-and-construction.webp",
+    "wp-content/uploads/2025/09/print-branding.webp",
+    "wp-content/uploads/2025/09/turnkey-civil-contracting.webp",
+    "wp-content/uploads/2025/09/mep-design-and-contracting.webp",
+    "wp-content/uploads/2025/09/reliance-trends-led-banner-work.webp",
+    "wp-content/uploads/2025/09/Civil-MEP-Renovation-Works-AOCC-Project-Office-in-Trivandrum.webp",
+    "wp-content/uploads/2025/09/Lucknow-Airport-Arrival.webp",
+    "wp-content/uploads/2025/09/know-more-impulse-branding-solution.webp"
+  ],
+  "breakdanceSource": true,
+  "manualReviewNeeded": false,
+  "reviewNotes": []
+}

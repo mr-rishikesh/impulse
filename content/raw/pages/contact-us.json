@@ -1,0 +1,31 @@
+{
+  "id": 1753,
+  "slug": "contact-us",
+  "title": "Contact Us",
+  "content": "<h1>Contact Us</h1>\n<p>At Impulse Branding Solution, we’re passionate about turning ideas into impactful realities. Whether you need high-quality print branding, turnkey civil contracting, integrated MEP services, or bespoke interior fit-outs and furniture, our team is ready to help.</p>\n<h2>Get in Touch with Impulse Branding Solution</h2>\n<p>2000 </p>\n<p>Since</p>\n<p>We're ready to discuss your project and provide tailored solutions. Reach out to us today!</p>\n<h2>Phone</h2>\n<p>+91-7304276161</p>\n<h2>Email</h2>\n<p>info@impulsebranding.in</p>\n<h2>Office</h2>\n<p>10, Somanigram, Opp. Amrutnagar, Building #20, Ajit Glass Garden Road, Goregaon - W, Mumbai - 400104</p>\n<h2>Business Hours</h2>\n<p>Monday - Saturday <br>9:00 am - 8:00pm<br>Sunday <br>Off</p>\n<h2>Social Media :</h2>\n<div class=\"social-icons\">\n<a href=\"https://www.facebook.com/\" aria-label=\"facebook\">facebook</a>\n<a href=\"https://twitter.com/\" aria-label=\"twitter\">twitter</a>\n<a href=\"http://linkedin.com/\" aria-label=\"linkedin\">linkedin</a>\n</div>\n<div class=\"google-map\" data-address=\"Impulse branding solutions\" data-title=\"Impulse branding solutions\"><p>Impulse branding solutions</p></div>\n<h3>Send Us a Message / Request a Free Quote</h3>\n<form data-form-name=\"Contact Form\">\n<label>Full Name<input type=\"text\" placeholder=\"Your Full Name\" required /></label>\n<label>Company Name<input type=\"text\" placeholder=\"Comapny Name\" /></label>\n<label>Email Address<input type=\"text\" placeholder=\"Email Address\" /></label>\n<label>Phone Number<input type=\"text\" placeholder=\"Phone Number\" /></label>\n<label>Services<input type=\"select\" placeholder=\"Services\" /></label>\n<label>How do you hear about us?<input type=\"select\" placeholder=\"How do you hear about us?\" /></label>\n<label>Message<textarea placeholder=\"Your Message\" required></textarea></label>\n<button type=\"submit\">Submit Your Inquiry</button>\n</form>\n<!-- TODO: MANUAL REVIEW - Contact Form 7: [contact-form-7 id=\"1eb72ed\" title=\"Newform 1\"] -->\n<h4>Why Work with Us</h4>\n<h3>Prompt Response</h3>\n<h3>Personalized Consultation</h3>\n<h3>No-Obligation Quotes</h3>\n<h3>Expert Advice</h3>",
+  "type": "page",
+  "status": "publish",
+  "date": "2025-09-22 09:54:13",
+  "modified": "2025-12-01 19:54:04",
+  "author": "1",
+  "excerpt": "",
+  "parent": 0,
+  "menuOrder": 0,
+  "seo": {
+    "title": "",
+    "description": "",
+    "canonical": "",
+    "ogImage": "",
+    "focusKeyword": "",
+    "faqSchema": null,
+    "articleSchema": null
+  },
+  "categories": [],
+  "tags": [],
+  "images": [],
+  "breakdanceSource": true,
+  "manualReviewNeeded": true,
+  "reviewNotes": [
+    "TODO: MANUAL REVIEW - Contact Form 7 shortcode: [contact-form-7 id=\"1eb72ed\" title=\"Newform 1\"]"
+  ]
+}

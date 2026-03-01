@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-next-app:*)",
+      "Bash(npx create-next-app@latest:*)",
+      "Bash(npm install:*)",
+      "Bash(npx next build:*)",
+      "Bash(__NEW_LINE_2736002304fd7169__ echo \"TABLE ANALYSIS COMPLETE - SEE RESULTS BELOW\")",
+      "Bash(npx tsx:*)",
+      "Bash(node -e:*)",
+      "Bash(python3:*)",
+      "Bash(node --version:*)",
+      "Bash(node:*)",
+      "Bash(npx tsc:*)",
+      "Bash(timeout 15 npx next dev:*)",
+      "Bash(bash:*)",
+      "Bash(python:*)",
+      "Bash(ls:*)",
+      "WebFetch(domain:impulsebranding.in)",
+      "Bash(npm run build:*)",
+      "Bash(npx tailwindcss:*)",
+      "Bash(done)",
+      "Bash(FILTER_BRANCH_SQUELCH_WARNING=1 git filter-branch:*)",
+      "Bash(git add:*)",
+<<<<<<< Updated upstream
+      "Bash(git commit:*)"
+=======
+      "Bash(git stash:*)"
+>>>>>>> Stashed changes
+    ]
+  }
+}

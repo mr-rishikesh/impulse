@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+/impulse
+# Next.js
+.next/
+out/
+/dbgf6cwxheafga
+# Build
+dist/
+build/
+/.next
+.next
+# Environment
+.env
+.env*.local
+/dbgf6cwxheafga.json
+# Debug
+npm-debug.log*
+/data
+# Misc
+.DS_Store
+*.tgz
+Thumbs.db
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# WordPress source (tracked separately, never modify)
+# impulse/
+# dbgf6cwxheafga.json

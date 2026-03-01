@@ -1,0 +1,162 @@
+[
+  {
+    "source": "/blogs",
+    "destination": "/blog",
+    "permanent": true
+  },
+  {
+    "source": "/category/:slug*",
+    "destination": "/blog",
+    "permanent": true
+  },
+  {
+    "source": "/tag/:slug*",
+    "destination": "/blog",
+    "permanent": true
+  },
+  {
+    "source": "/author/:slug*",
+    "destination": "/blog",
+    "permanent": true
+  },
+  {
+    "source": "/feed",
+    "destination": "/",
+    "permanent": true
+  },
+  {
+    "source": "/feed/:slug*",
+    "destination": "/",
+    "permanent": true
+  },
+  {
+    "source": "/rss",
+    "destination": "/",
+    "permanent": true
+  },
+  {
+    "source": "/comments/feed",
+    "destination": "/",
+    "permanent": true
+  },
+  {
+    "source": "/search/:slug*",
+    "destination": "/",
+    "permanent": false
+  },
+  {
+    "source": "/wp-login.php",
+    "destination": "/",
+    "permanent": false
+  },
+  {
+    "source": "/wp-admin",
+    "destination": "/",
+    "permanent": false
+  },
+  {
+    "source": "/wp-admin/:slug*",
+    "destination": "/",
+    "permanent": false
+  },
+  {
+    "source": "/wp-json/:slug*",
+    "destination": "/",
+    "permanent": false
+  },
+  {
+    "source": "/xmlrpc.php",
+    "destination": "/",
+    "permanent": false
+  },
+  {
+    "source": "/acrylic-sign-board-types-price-uses",
+    "destination": "/blog/acrylic-sign-board-types-price-uses",
+    "permanent": true
+  },
+  {
+    "source": "/advertising-signage-board-types-benefits",
+    "destination": "/blog/advertising-signage-board-types-benefits",
+    "permanent": true
+  },
+  {
+    "source": "/best-hvac-company-in-delhi",
+    "destination": "/blog/best-hvac-company-in-delhi",
+    "permanent": true
+  },
+  {
+    "source": "/best-mep-consultants-in-india",
+    "destination": "/blog/best-mep-consultants-in-india",
+    "permanent": true
+  },
+  {
+    "source": "/best-mep-consultants-in-mumbai",
+    "destination": "/blog/best-mep-consultants-in-mumbai",
+    "permanent": true
+  },
+  {
+    "source": "/common-civil-construction-mistakes",
+    "destination": "/blog/common-civil-construction-mistakes",
+    "permanent": true
+  },
+  {
+    "source": "/digital-vs-traditional-printing",
+    "destination": "/blog/digital-vs-traditional-printing",
+    "permanent": true
+  },
+  {
+    "source": "/flex-glow-sign-board-price-design-guide",
+    "destination": "/blog/flex-glow-sign-board-price-design-guide",
+    "permanent": true
+  },
+  {
+    "source": "/flex-printing-in-india",
+    "destination": "/blog/flex-printing-in-india",
+    "permanent": true
+  },
+  {
+    "source": "/glow-signs-vs-digital-printing-guide",
+    "destination": "/blog/glow-signs-vs-digital-printing-guide",
+    "permanent": true
+  },
+  {
+    "source": "/how-custom-loose-furniture-builds-brand-identity",
+    "destination": "/blog/how-custom-loose-furniture-builds-brand-identity",
+    "permanent": true
+  },
+  {
+    "source": "/how-mep-contractors-improve-energy-efficiency-in-modern-buildings",
+    "destination": "/blog/how-mep-contractors-improve-energy-efficiency-in-modern-buildings",
+    "permanent": true
+  },
+  {
+    "source": "/learn-how-energy-efficient-mep-systems-reduce-costs",
+    "destination": "/blog/learn-how-energy-efficient-mep-systems-reduce-costs",
+    "permanent": true
+  },
+  {
+    "source": "/neon-sign-board-guide",
+    "destination": "/blog/neon-sign-board-guide",
+    "permanent": true
+  },
+  {
+    "source": "/one-way-vision-printing-service-guide",
+    "destination": "/blog/one-way-vision-printing-service-guide",
+    "permanent": true
+  },
+  {
+    "source": "/plumbing-solutions-for-modern-buildings",
+    "destination": "/blog/plumbing-solutions-for-modern-buildings",
+    "permanent": true
+  },
+  {
+    "source": "/what-is-backlit-glow-sign-board",
+    "destination": "/blog/what-is-backlit-glow-sign-board",
+    "permanent": true
+  },
+  {
+    "source": "/what-is-vinyl-printing",
+    "destination": "/blog/what-is-vinyl-printing",
+    "permanent": true
+  }
+]
